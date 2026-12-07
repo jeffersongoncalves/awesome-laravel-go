@@ -34,8 +34,8 @@
 | [**Laravel Go GA4**](https://github.com/jeffersongoncalves/laravel-go-ga4) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Mixpanel API**](https://github.com/jeffersongoncalves/laravel-go-mixpanel-api) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Optimizely**](https://github.com/jeffersongoncalves/laravel-go-optimizely) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Page Visits**](https://github.com/jeffersongoncalves/laravel-go-page-visits) | — | — | — |
-| [**Laravel Go PostHog**](https://github.com/jeffersongoncalves/laravel-go-posthog) | — | — | — |
+| [**Laravel Go Page Visits**](https://github.com/jeffersongoncalves/laravel-go-page-visits) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go PostHog**](https://github.com/jeffersongoncalves/laravel-go-posthog) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Segment**](https://github.com/jeffersongoncalves/laravel-go-segment) | `v0.1.0` | ✅ passing | ⭐ 1 |
 
 ## 📣 Marketing, CRM & Email
