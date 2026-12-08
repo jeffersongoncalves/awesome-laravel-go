@@ -213,10 +213,10 @@
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go Help Desk**](https://github.com/jeffersongoncalves/laravel-go-help-desk) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Help Desk**](https://github.com/jeffersongoncalves/laravel-go-help-desk) | `v0.1.0` | ✅ passing | ⭐ 2 |
 | [**Laravel Go Intercom**](https://github.com/jeffersongoncalves/laravel-go-intercom) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Knowledge Base**](https://github.com/jeffersongoncalves/laravel-go-knowledge-base) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Service Desk**](https://github.com/jeffersongoncalves/laravel-go-service-desk) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Service Desk**](https://github.com/jeffersongoncalves/laravel-go-service-desk) | `v0.1.0` | ✅ passing | ⭐ 2 |
 | [**Laravel Go WhatsApp Widget**](https://github.com/jeffersongoncalves/laravel-go-whatsapp-widget) | `v0.1.0` | ✅ passing | ⭐ 1 |
 
 ## 📝 Content & Localization
