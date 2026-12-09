@@ -4,11 +4,11 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**172** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**173** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
-- [📊 Analytics & Tracking](#-analytics--tracking) (13)
+- [📊 Analytics & Tracking](#-analytics--tracking) (14)
 - [📣 Marketing, CRM & Email](#-marketing-crm--email) (22)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
 - [🛡️ Privacy & Consent](#-privacy--consent) (1)
@@ -38,6 +38,7 @@
 | [**Laravel Go Gtm**](https://github.com/jeffersongoncalves/laravel-go-gtm) | `v0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Go Hotjar**](https://github.com/jeffersongoncalves/laravel-go-hotjar) | `v0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Go Matomo**](https://github.com/jeffersongoncalves/laravel-go-matomo) | — | — | — |
+| [**Laravel Go Mixpanel**](https://github.com/jeffersongoncalves/laravel-go-mixpanel) | — | — | — |
 | [**Laravel Go Mixpanel API**](https://github.com/jeffersongoncalves/laravel-go-mixpanel-api) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Optimizely**](https://github.com/jeffersongoncalves/laravel-go-optimizely) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Page Visits**](https://github.com/jeffersongoncalves/laravel-go-page-visits) | `v0.1.0` | ✅ passing | ⭐ 1 |
