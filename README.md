@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**187** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**188** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -20,7 +20,7 @@
 - [🇧🇷 Brazil](#-brazil) (5)
 - [🔐 Auth, SSO & Security](#-auth-sso--security) (21)
 - [💳 Payments, Commerce & Affiliates](#-payments-commerce--affiliates) (8)
-- [💬 Support & Help Desk](#-support--help-desk) (6)
+- [💬 Support & Help Desk](#-support--help-desk) (7)
 - [📝 Content & Localization](#-content--localization) (6)
 - [🔗 Integrations & Automation](#-integrations--automation) (14)
 - [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (8)
@@ -238,6 +238,7 @@
 | [**Laravel Go Intercom**](https://github.com/jeffersongoncalves/laravel-go-intercom) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Knowledge Base**](https://github.com/jeffersongoncalves/laravel-go-knowledge-base) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Service Desk**](https://github.com/jeffersongoncalves/laravel-go-service-desk) | `v0.1.0` | ✅ passing | ⭐ 2 |
+| [**Laravel Go Tawk.to**](https://github.com/jeffersongoncalves/laravel-go-tawk-to) | — | — | — |
 | [**Laravel Go WhatsApp Widget**](https://github.com/jeffersongoncalves/laravel-go-whatsapp-widget) | `v0.1.0` | ✅ passing | ⭐ 1 |
 
 ## 📝 Content & Localization
