@@ -4,12 +4,12 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**196** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**197** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
 - [📊 Analytics & Tracking](#-analytics--tracking) (27)
-- [📣 Marketing, CRM & Email](#-marketing-crm--email) (23)
+- [📣 Marketing, CRM & Email](#-marketing-crm--email) (24)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
 - [🛡️ Privacy & Consent](#-privacy--consent) (2)
 - [🇧🇷 Privacy — LGPD (Brazil)](#-privacy--lgpd-brazil) (11)
@@ -76,6 +76,7 @@
 | [**Laravel Go Instantly**](https://github.com/jeffersongoncalves/laravel-go-instantly) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Klaviyo**](https://github.com/jeffersongoncalves/laravel-go-klaviyo) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Lemlist**](https://github.com/jeffersongoncalves/laravel-go-lemlist) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Mail**](https://github.com/jeffersongoncalves/laravel-go-mail) | — | — | — |
 | [**Laravel Go Mail Editor**](https://github.com/jeffersongoncalves/laravel-go-mail-editor) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Mailchimp**](https://github.com/jeffersongoncalves/laravel-go-mailchimp) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Newsletter**](https://github.com/jeffersongoncalves/laravel-go-newsletter) | `v0.1.0` | ✅ passing | ⭐ 2 |
