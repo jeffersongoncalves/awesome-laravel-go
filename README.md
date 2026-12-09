@@ -4,11 +4,11 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**173** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**174** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
-- [📊 Analytics & Tracking](#-analytics--tracking) (14)
+- [📊 Analytics & Tracking](#-analytics--tracking) (15)
 - [📣 Marketing, CRM & Email](#-marketing-crm--email) (22)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
 - [🛡️ Privacy & Consent](#-privacy--consent) (1)
@@ -42,6 +42,7 @@
 | [**Laravel Go Mixpanel API**](https://github.com/jeffersongoncalves/laravel-go-mixpanel-api) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Optimizely**](https://github.com/jeffersongoncalves/laravel-go-optimizely) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Page Visits**](https://github.com/jeffersongoncalves/laravel-go-page-visits) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Pixel**](https://github.com/jeffersongoncalves/laravel-go-pixel) | — | — | — |
 | [**Laravel Go PostHog**](https://github.com/jeffersongoncalves/laravel-go-posthog) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Segment**](https://github.com/jeffersongoncalves/laravel-go-segment) | `v0.1.0` | ✅ passing | ⭐ 1 |
 
