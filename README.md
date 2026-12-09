@@ -4,11 +4,11 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**177** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**178** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
-- [📊 Analytics & Tracking](#-analytics--tracking) (18)
+- [📊 Analytics & Tracking](#-analytics--tracking) (19)
 - [📣 Marketing, CRM & Email](#-marketing-crm--email) (22)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
 - [🛡️ Privacy & Consent](#-privacy--consent) (1)
@@ -33,6 +33,7 @@
 | [**Laravel Go Adobe Analytics**](https://github.com/jeffersongoncalves/laravel-go-adobe-analytics) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Amplitude**](https://github.com/jeffersongoncalves/laravel-go-amplitude) | — | — | — |
 | [**Laravel Go Clarity**](https://github.com/jeffersongoncalves/laravel-go-clarity) | `v0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Go Cloudflare Web Analytics**](https://github.com/jeffersongoncalves/laravel-go-cloudflare-web-analytics) | — | — | — |
 | [**Laravel Go Fathom**](https://github.com/jeffersongoncalves/laravel-go-fathom) | `v0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Go GA4**](https://github.com/jeffersongoncalves/laravel-go-ga4) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Gtag**](https://github.com/jeffersongoncalves/laravel-go-gtag) | — | — | — |
