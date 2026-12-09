@@ -4,11 +4,11 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**178** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**179** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
-- [📊 Analytics & Tracking](#-analytics--tracking) (19)
+- [📊 Analytics & Tracking](#-analytics--tracking) (20)
 - [📣 Marketing, CRM & Email](#-marketing-crm--email) (22)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
 - [🛡️ Privacy & Consent](#-privacy--consent) (1)
@@ -48,6 +48,7 @@
 | [**Laravel Go Plausible**](https://github.com/jeffersongoncalves/laravel-go-plausible) | — | — | — |
 | [**Laravel Go PostHog**](https://github.com/jeffersongoncalves/laravel-go-posthog) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Segment**](https://github.com/jeffersongoncalves/laravel-go-segment) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Simple Analytics**](https://github.com/jeffersongoncalves/laravel-go-simple-analytics) | — | — | — |
 | [**Laravel Go Umami**](https://github.com/jeffersongoncalves/laravel-go-umami) | — | — | — |
 
 ## 📣 Marketing, CRM & Email
