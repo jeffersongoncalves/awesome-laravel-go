@@ -4,11 +4,11 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**185** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**186** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
-- [📊 Analytics & Tracking](#-analytics--tracking) (26)
+- [📊 Analytics & Tracking](#-analytics--tracking) (27)
 - [📣 Marketing, CRM & Email](#-marketing-crm--email) (22)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
 - [🛡️ Privacy & Consent](#-privacy--consent) (1)
@@ -45,6 +45,7 @@
 | [**Laravel Go Metrics GA4**](https://github.com/jeffersongoncalves/laravel-go-metrics-ga4) | — | — | — |
 | [**Laravel Go Metrics Matomo**](https://github.com/jeffersongoncalves/laravel-go-metrics-matomo) | — | — | — |
 | [**Laravel Go Metrics Plausible**](https://github.com/jeffersongoncalves/laravel-go-metrics-plausible) | — | — | — |
+| [**Laravel Go Metrics PostHog**](https://github.com/jeffersongoncalves/laravel-go-metrics-posthog) | — | — | — |
 | [**Laravel Go Mixpanel**](https://github.com/jeffersongoncalves/laravel-go-mixpanel) | — | — | — |
 | [**Laravel Go Mixpanel API**](https://github.com/jeffersongoncalves/laravel-go-mixpanel-api) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Optimizely**](https://github.com/jeffersongoncalves/laravel-go-optimizely) | `v0.1.0` | ✅ passing | ⭐ 1 |
