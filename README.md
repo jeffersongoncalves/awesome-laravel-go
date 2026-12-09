@@ -4,14 +4,14 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**188** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**189** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
 - [📊 Analytics & Tracking](#-analytics--tracking) (27)
 - [📣 Marketing, CRM & Email](#-marketing-crm--email) (22)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
-- [🛡️ Privacy & Consent](#-privacy--consent) (1)
+- [🛡️ Privacy & Consent](#-privacy--consent) (2)
 - [🇧🇷 Privacy — LGPD (Brazil)](#-privacy--lgpd-brazil) (11)
 - [🇪🇺 Privacy — GDPR (EU)](#-privacy--gdpr-eu) (10)
 - [🇺🇸 Privacy — CCPA (California)](#-privacy--ccpa-california) (10)
@@ -105,6 +105,7 @@
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
+| [**Laravel Go Cookie Consent**](https://github.com/jeffersongoncalves/laravel-go-cookie-consent) | — | — | — |
 | [**Laravel Go Privacy**](https://github.com/jeffersongoncalves/laravel-go-privacy) | `v0.1.0` | ✅ passing | ⭐ 1 |
 
 ## 🇧🇷 Privacy — LGPD (Brazil)
