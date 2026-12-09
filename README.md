@@ -4,11 +4,11 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**180** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**181** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
-- [📊 Analytics & Tracking](#-analytics--tracking) (21)
+- [📊 Analytics & Tracking](#-analytics--tracking) (22)
 - [📣 Marketing, CRM & Email](#-marketing-crm--email) (22)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
 - [🛡️ Privacy & Consent](#-privacy--consent) (1)
@@ -45,6 +45,7 @@
 | [**Laravel Go Mixpanel API**](https://github.com/jeffersongoncalves/laravel-go-mixpanel-api) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Optimizely**](https://github.com/jeffersongoncalves/laravel-go-optimizely) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Page Visits**](https://github.com/jeffersongoncalves/laravel-go-page-visits) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Pirsch**](https://github.com/jeffersongoncalves/laravel-go-pirsch) | — | — | — |
 | [**Laravel Go Pixel**](https://github.com/jeffersongoncalves/laravel-go-pixel) | — | — | — |
 | [**Laravel Go Plausible**](https://github.com/jeffersongoncalves/laravel-go-plausible) | — | — | — |
 | [**Laravel Go PostHog**](https://github.com/jeffersongoncalves/laravel-go-posthog) | `v0.1.0` | ✅ passing | ⭐ 1 |
