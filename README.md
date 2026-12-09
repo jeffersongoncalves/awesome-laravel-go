@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**189** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**190** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -23,7 +23,7 @@
 - [💬 Support & Help Desk](#-support--help-desk) (7)
 - [📝 Content & Localization](#-content--localization) (6)
 - [🔗 Integrations & Automation](#-integrations--automation) (14)
-- [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (8)
+- [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (9)
 - [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (10)
 
 ## 📊 Analytics & Tracking
@@ -283,6 +283,7 @@
 | [**Laravel Go Queue Consumer**](https://github.com/jeffersongoncalves/laravel-go-queue-consumer) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Queue Management**](https://github.com/jeffersongoncalves/laravel-go-queue-management) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Queue Worker**](https://github.com/jeffersongoncalves/laravel-go-queue-worker) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Settings Discord Logger**](https://github.com/jeffersongoncalves/laravel-go-settings-discord-logger) | — | — | — |
 | [**Laravel Go Telegram Logger**](https://github.com/jeffersongoncalves/laravel-go-telegram-logger) | `v0.1.0` | ✅ passing | ⭐ 1 |
 
 ## 🧰 Developer Tools & Utilities
