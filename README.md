@@ -4,11 +4,11 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**179** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**180** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
-- [📊 Analytics & Tracking](#-analytics--tracking) (20)
+- [📊 Analytics & Tracking](#-analytics--tracking) (21)
 - [📣 Marketing, CRM & Email](#-marketing-crm--email) (22)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
 - [🛡️ Privacy & Consent](#-privacy--consent) (1)
@@ -36,6 +36,7 @@
 | [**Laravel Go Cloudflare Web Analytics**](https://github.com/jeffersongoncalves/laravel-go-cloudflare-web-analytics) | — | — | — |
 | [**Laravel Go Fathom**](https://github.com/jeffersongoncalves/laravel-go-fathom) | `v0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Go GA4**](https://github.com/jeffersongoncalves/laravel-go-ga4) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go GoatCounter**](https://github.com/jeffersongoncalves/laravel-go-goatcounter) | — | — | — |
 | [**Laravel Go Gtag**](https://github.com/jeffersongoncalves/laravel-go-gtag) | — | — | — |
 | [**Laravel Go Gtm**](https://github.com/jeffersongoncalves/laravel-go-gtm) | `v0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Go Hotjar**](https://github.com/jeffersongoncalves/laravel-go-hotjar) | `v0.1.0` | ✅ passing | ⭐ 0 |
