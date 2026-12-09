@@ -78,7 +78,7 @@
 | [**Laravel Go Lemlist**](https://github.com/jeffersongoncalves/laravel-go-lemlist) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Mail Editor**](https://github.com/jeffersongoncalves/laravel-go-mail-editor) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Mailchimp**](https://github.com/jeffersongoncalves/laravel-go-mailchimp) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Newsletter**](https://github.com/jeffersongoncalves/laravel-go-newsletter) | `v0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Go Newsletter**](https://github.com/jeffersongoncalves/laravel-go-newsletter) | `v0.1.0` | ✅ passing | ⭐ 2 |
 | [**Laravel Go OneSignal**](https://github.com/jeffersongoncalves/laravel-go-onesignal) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Postmark**](https://github.com/jeffersongoncalves/laravel-go-postmark) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Resend**](https://github.com/jeffersongoncalves/laravel-go-resend) | `v0.1.0` | ✅ passing | ⭐ 1 |
