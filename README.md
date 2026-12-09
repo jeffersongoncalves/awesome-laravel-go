@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**165** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**166** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -24,7 +24,7 @@
 - [📝 Content & Localization](#-content--localization) (6)
 - [🔗 Integrations & Automation](#-integrations--automation) (14)
 - [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (8)
-- [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (9)
+- [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (10)
 
 ## 📊 Analytics & Tracking
 
@@ -274,8 +274,9 @@
 | [**Laravel Go Pwa Service Worker**](https://github.com/jeffersongoncalves/laravel-go-pwa-service-worker) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Report Url**](https://github.com/jeffersongoncalves/laravel-go-report-url) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Saved Filter**](https://github.com/jeffersongoncalves/laravel-go-saved-filter) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Settings**](https://github.com/jeffersongoncalves/laravel-go-settings) | — | — | — |
 | [**Laravel Go Short URL**](https://github.com/jeffersongoncalves/laravel-go-short-url) | `v0.1.0` | ✅ passing | ⭐ 1 |
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-08. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-09. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
