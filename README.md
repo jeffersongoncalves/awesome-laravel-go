@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**186** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**187** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -20,7 +20,7 @@
 - [🇧🇷 Brazil](#-brazil) (5)
 - [🔐 Auth, SSO & Security](#-auth-sso--security) (21)
 - [💳 Payments, Commerce & Affiliates](#-payments-commerce--affiliates) (8)
-- [💬 Support & Help Desk](#-support--help-desk) (5)
+- [💬 Support & Help Desk](#-support--help-desk) (6)
 - [📝 Content & Localization](#-content--localization) (6)
 - [🔗 Integrations & Automation](#-integrations--automation) (14)
 - [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (8)
@@ -233,6 +233,7 @@
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
+| [**Laravel Go Crisp**](https://github.com/jeffersongoncalves/laravel-go-crisp) | — | — | — |
 | [**Laravel Go Help Desk**](https://github.com/jeffersongoncalves/laravel-go-help-desk) | `v0.1.0` | ✅ passing | ⭐ 2 |
 | [**Laravel Go Intercom**](https://github.com/jeffersongoncalves/laravel-go-intercom) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Knowledge Base**](https://github.com/jeffersongoncalves/laravel-go-knowledge-base) | `v0.1.0` | ✅ passing | ⭐ 1 |
