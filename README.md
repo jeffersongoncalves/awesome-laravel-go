@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**194** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**195** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -21,7 +21,7 @@
 - [🔐 Auth, SSO & Security](#-auth-sso--security) (21)
 - [💳 Payments, Commerce & Affiliates](#-payments-commerce--affiliates) (8)
 - [💬 Support & Help Desk](#-support--help-desk) (7)
-- [📝 Content & Localization](#-content--localization) (10)
+- [📝 Content & Localization](#-content--localization) (11)
 - [🔗 Integrations & Automation](#-integrations--automation) (14)
 - [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (9)
 - [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (10)
@@ -248,6 +248,7 @@
 |:--|:--:|:--:|:--:|
 | [**Laravel Go Auto Translate**](https://github.com/jeffersongoncalves/laravel-go-auto-translate) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Benefit**](https://github.com/jeffersongoncalves/laravel-go-benefit) | `v0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Go CMS**](https://github.com/jeffersongoncalves/laravel-go-cms) | — | — | — |
 | [**Laravel Go FAQ**](https://github.com/jeffersongoncalves/laravel-go-faq) | `v0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Go How It Works**](https://github.com/jeffersongoncalves/laravel-go-how-it-works) | `v0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Go Locale Cookie**](https://github.com/jeffersongoncalves/laravel-go-locale-cookie) | `v0.1.0` | ✅ passing | ⭐ 1 |
