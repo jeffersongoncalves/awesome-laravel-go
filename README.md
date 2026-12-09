@@ -4,11 +4,11 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**171** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**172** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
-- [📊 Analytics & Tracking](#-analytics--tracking) (12)
+- [📊 Analytics & Tracking](#-analytics--tracking) (13)
 - [📣 Marketing, CRM & Email](#-marketing-crm--email) (22)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
 - [🛡️ Privacy & Consent](#-privacy--consent) (1)
@@ -31,12 +31,13 @@
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
 | [**Laravel Go Adobe Analytics**](https://github.com/jeffersongoncalves/laravel-go-adobe-analytics) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Clarity**](https://github.com/jeffersongoncalves/laravel-go-clarity) | — | — | — |
-| [**Laravel Go Fathom**](https://github.com/jeffersongoncalves/laravel-go-fathom) | — | — | — |
+| [**Laravel Go Clarity**](https://github.com/jeffersongoncalves/laravel-go-clarity) | `v0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Go Fathom**](https://github.com/jeffersongoncalves/laravel-go-fathom) | `v0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Go GA4**](https://github.com/jeffersongoncalves/laravel-go-ga4) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Gtag**](https://github.com/jeffersongoncalves/laravel-go-gtag) | — | — | — |
-| [**Laravel Go Gtm**](https://github.com/jeffersongoncalves/laravel-go-gtm) | — | — | — |
-| [**Laravel Go Hotjar**](https://github.com/jeffersongoncalves/laravel-go-hotjar) | — | — | — |
+| [**Laravel Go Gtm**](https://github.com/jeffersongoncalves/laravel-go-gtm) | `v0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Go Hotjar**](https://github.com/jeffersongoncalves/laravel-go-hotjar) | `v0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Go Matomo**](https://github.com/jeffersongoncalves/laravel-go-matomo) | — | — | — |
 | [**Laravel Go Mixpanel API**](https://github.com/jeffersongoncalves/laravel-go-mixpanel-api) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Optimizely**](https://github.com/jeffersongoncalves/laravel-go-optimizely) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Page Visits**](https://github.com/jeffersongoncalves/laravel-go-page-visits) | `v0.1.0` | ✅ passing | ⭐ 1 |
@@ -279,7 +280,7 @@
 | [**Laravel Go Pwa Service Worker**](https://github.com/jeffersongoncalves/laravel-go-pwa-service-worker) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Report Url**](https://github.com/jeffersongoncalves/laravel-go-report-url) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Saved Filter**](https://github.com/jeffersongoncalves/laravel-go-saved-filter) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Settings**](https://github.com/jeffersongoncalves/laravel-go-settings) | — | — | — |
+| [**Laravel Go Settings**](https://github.com/jeffersongoncalves/laravel-go-settings) | `v0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Go Short URL**](https://github.com/jeffersongoncalves/laravel-go-short-url) | `v0.1.0` | ✅ passing | ⭐ 1 |
 
 ---
