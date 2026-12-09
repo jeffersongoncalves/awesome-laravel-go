@@ -4,11 +4,11 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**184** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**185** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
-- [📊 Analytics & Tracking](#-analytics--tracking) (25)
+- [📊 Analytics & Tracking](#-analytics--tracking) (26)
 - [📣 Marketing, CRM & Email](#-marketing-crm--email) (22)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
 - [🛡️ Privacy & Consent](#-privacy--consent) (1)
@@ -43,6 +43,7 @@
 | [**Laravel Go Matomo**](https://github.com/jeffersongoncalves/laravel-go-matomo) | — | — | — |
 | [**Laravel Go Metrics Fathom**](https://github.com/jeffersongoncalves/laravel-go-metrics-fathom) | — | — | — |
 | [**Laravel Go Metrics GA4**](https://github.com/jeffersongoncalves/laravel-go-metrics-ga4) | — | — | — |
+| [**Laravel Go Metrics Matomo**](https://github.com/jeffersongoncalves/laravel-go-metrics-matomo) | — | — | — |
 | [**Laravel Go Metrics Plausible**](https://github.com/jeffersongoncalves/laravel-go-metrics-plausible) | — | — | — |
 | [**Laravel Go Mixpanel**](https://github.com/jeffersongoncalves/laravel-go-mixpanel) | — | — | — |
 | [**Laravel Go Mixpanel API**](https://github.com/jeffersongoncalves/laravel-go-mixpanel-api) | `v0.1.0` | ✅ passing | ⭐ 1 |
