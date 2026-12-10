@@ -76,7 +76,7 @@
 | [**Laravel Go Instantly**](https://github.com/jeffersongoncalves/laravel-go-instantly) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Klaviyo**](https://github.com/jeffersongoncalves/laravel-go-klaviyo) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Lemlist**](https://github.com/jeffersongoncalves/laravel-go-lemlist) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Mail**](https://github.com/jeffersongoncalves/laravel-go-mail) | — | — | — |
+| [**Laravel Go Mail**](https://github.com/jeffersongoncalves/laravel-go-mail) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Mail Editor**](https://github.com/jeffersongoncalves/laravel-go-mail-editor) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Mailchimp**](https://github.com/jeffersongoncalves/laravel-go-mailchimp) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Newsletter**](https://github.com/jeffersongoncalves/laravel-go-newsletter) | `v0.1.0` | ✅ passing | ⭐ 2 |
@@ -249,14 +249,14 @@
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
 | [**Laravel Go Auto Translate**](https://github.com/jeffersongoncalves/laravel-go-auto-translate) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Benefit**](https://github.com/jeffersongoncalves/laravel-go-benefit) | `v0.1.0` | ✅ passing | ⭐ 0 |
-| [**Laravel Go CMS**](https://github.com/jeffersongoncalves/laravel-go-cms) | `v0.1.0` | ✅ passing | ⭐ 0 |
-| [**Laravel Go FAQ**](https://github.com/jeffersongoncalves/laravel-go-faq) | `v0.1.0` | ✅ passing | ⭐ 0 |
-| [**Laravel Go How It Works**](https://github.com/jeffersongoncalves/laravel-go-how-it-works) | `v0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Go Benefit**](https://github.com/jeffersongoncalves/laravel-go-benefit) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go CMS**](https://github.com/jeffersongoncalves/laravel-go-cms) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go FAQ**](https://github.com/jeffersongoncalves/laravel-go-faq) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go How It Works**](https://github.com/jeffersongoncalves/laravel-go-how-it-works) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Locale Cookie**](https://github.com/jeffersongoncalves/laravel-go-locale-cookie) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Markdown**](https://github.com/jeffersongoncalves/laravel-go-markdown) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Markdown for Agents**](https://github.com/jeffersongoncalves/laravel-go-markdown-for-agents) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Testimonial**](https://github.com/jeffersongoncalves/laravel-go-testimonial) | `v0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Go Testimonial**](https://github.com/jeffersongoncalves/laravel-go-testimonial) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Topic Normalizer**](https://github.com/jeffersongoncalves/laravel-go-topic-normalizer) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Translation Manager**](https://github.com/jeffersongoncalves/laravel-go-translation-manager) | `v0.1.0` | ✅ passing | ⭐ 1 |
 
@@ -310,4 +310,4 @@
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-09. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-10. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
