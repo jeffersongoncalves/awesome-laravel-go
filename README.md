@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**197** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**198** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -24,7 +24,7 @@
 - [📝 Content & Localization](#-content--localization) (11)
 - [🔗 Integrations & Automation](#-integrations--automation) (14)
 - [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (9)
-- [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (10)
+- [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (11)
 
 ## 📊 Analytics & Tracking
 
@@ -187,11 +187,11 @@
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go Autentique**](https://github.com/jeffersongoncalves/laravel-go-autentique) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Autentique**](https://github.com/jeffersongoncalves/laravel-go-autentique) | `v0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Brazil Holidays**](https://github.com/jeffersongoncalves/laravel-go-brazil-holidays) | `v0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go CEP**](https://github.com/jeffersongoncalves/laravel-go-cep) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go CNPJ**](https://github.com/jeffersongoncalves/laravel-go-cnpj) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go ZapSign**](https://github.com/jeffersongoncalves/laravel-go-zapsign) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go ZapSign**](https://github.com/jeffersongoncalves/laravel-go-zapsign) | `v0.2.0` | ✅ passing | ⭐ 1 |
 
 ## 🔐 Auth, SSO & Security
 
@@ -237,10 +237,10 @@
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
 | [**Laravel Go Crisp**](https://github.com/jeffersongoncalves/laravel-go-crisp) | `v0.1.0` | ✅ passing | ⭐ 2 |
-| [**Laravel Go Help Desk**](https://github.com/jeffersongoncalves/laravel-go-help-desk) | `v0.1.0` | ✅ passing | ⭐ 2 |
+| [**Laravel Go Help Desk**](https://github.com/jeffersongoncalves/laravel-go-help-desk) | `v0.3.0` | ✅ passing | ⭐ 2 |
 | [**Laravel Go Intercom**](https://github.com/jeffersongoncalves/laravel-go-intercom) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Knowledge Base**](https://github.com/jeffersongoncalves/laravel-go-knowledge-base) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Service Desk**](https://github.com/jeffersongoncalves/laravel-go-service-desk) | `v0.1.0` | ✅ passing | ⭐ 2 |
+| [**Laravel Go Service Desk**](https://github.com/jeffersongoncalves/laravel-go-service-desk) | `v0.2.0` | ✅ passing | ⭐ 2 |
 | [**Laravel Go Tawk.to**](https://github.com/jeffersongoncalves/laravel-go-tawk-to) | `v0.1.0` | ✅ passing | ⭐ 2 |
 | [**Laravel Go WhatsApp Widget**](https://github.com/jeffersongoncalves/laravel-go-whatsapp-widget) | `v0.1.0` | ✅ passing | ⭐ 1 |
 
@@ -297,6 +297,7 @@
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
+| [**Laravel Go Ban**](https://github.com/jeffersongoncalves/laravel-go-ban) | — | — | — |
 | [**Laravel Go Created By**](https://github.com/jeffersongoncalves/laravel-go-created-by) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Fake Cartoons**](https://github.com/jeffersongoncalves/laravel-go-fake-cartoons) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Favicon**](https://github.com/jeffersongoncalves/laravel-go-favicon) | `v0.1.0` | ✅ passing | ⭐ 1 |
@@ -306,8 +307,8 @@
 | [**Laravel Go Report Url**](https://github.com/jeffersongoncalves/laravel-go-report-url) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Saved Filter**](https://github.com/jeffersongoncalves/laravel-go-saved-filter) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Settings**](https://github.com/jeffersongoncalves/laravel-go-settings) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Short URL**](https://github.com/jeffersongoncalves/laravel-go-short-url) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Short URL**](https://github.com/jeffersongoncalves/laravel-go-short-url) | `v0.1.0` | ⏳ running | ⭐ 1 |
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-11. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-12. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
