@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**199** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**200** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -25,6 +25,7 @@
 - [🔗 Integrations & Automation](#-integrations--automation) (14)
 - [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (9)
 - [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (12)
+- [📦 Other](#-other) (1)
 
 ## 📊 Analytics & Tracking
 
@@ -201,7 +202,7 @@
 | [**Laravel Go Html Sanitizer**](https://github.com/jeffersongoncalves/laravel-go-html-sanitizer) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go IP Reputation**](https://github.com/jeffersongoncalves/laravel-go-ip-reputation) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go SAML2**](https://github.com/jeffersongoncalves/laravel-go-saml2) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Scanner Guard**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Scanner Guard**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard) | `v0.3.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Scanner Guard Apache**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-apache) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Scanner Guard AWS WAF**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-aws-waf) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Scanner Guard Caddy**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-caddy) | `v0.1.0` | ✅ passing | ⭐ 1 |
@@ -297,8 +298,8 @@
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go Ban**](https://github.com/jeffersongoncalves/laravel-go-ban) | — | — | — |
-| [**Laravel Go Carve**](https://github.com/jeffersongoncalves/laravel-go-carve) | — | — | — |
+| [**Laravel Go Ban**](https://github.com/jeffersongoncalves/laravel-go-ban) | `v0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Go Carve**](https://github.com/jeffersongoncalves/laravel-go-carve) | `v0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Go Created By**](https://github.com/jeffersongoncalves/laravel-go-created-by) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Fake Cartoons**](https://github.com/jeffersongoncalves/laravel-go-fake-cartoons) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Favicon**](https://github.com/jeffersongoncalves/laravel-go-favicon) | `v0.1.0` | ✅ passing | ⭐ 1 |
@@ -308,7 +309,13 @@
 | [**Laravel Go Report Url**](https://github.com/jeffersongoncalves/laravel-go-report-url) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Saved Filter**](https://github.com/jeffersongoncalves/laravel-go-saved-filter) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Settings**](https://github.com/jeffersongoncalves/laravel-go-settings) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Short URL**](https://github.com/jeffersongoncalves/laravel-go-short-url) | `v0.1.0` | ⏳ running | ⭐ 1 |
+| [**Laravel Go Short URL**](https://github.com/jeffersongoncalves/laravel-go-short-url) | `v0.2.0` | ✅ passing | ⭐ 1 |
+
+## 📦 Other
+
+| Package | Release | Tests | Stars |
+|:--|:--:|:--:|:--:|
+| [**Laravel Go Keyable**](https://github.com/jeffersongoncalves/laravel-go-keyable) | — | — | — |
 
 ---
 
