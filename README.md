@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**204** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**205** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -25,7 +25,7 @@
 - [🔗 Integrations & Automation](#-integrations--automation) (15)
 - [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (9)
 - [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (12)
-- [📦 Other](#-other) (3)
+- [📦 Other](#-other) (4)
 
 ## 📊 Analytics & Tracking
 
@@ -320,6 +320,7 @@
 | [**Laravel Go Keyable**](https://github.com/jeffersongoncalves/laravel-go-keyable) | — | — | — |
 | [**Laravel Go One Time Operations**](https://github.com/jeffersongoncalves/laravel-go-one-time-operations) | — | — | — |
 | [**Laravel Go Review Rateable**](https://github.com/jeffersongoncalves/laravel-go-review-rateable) | — | — | — |
+| [**Laravel Go Whatsapp**](https://github.com/jeffersongoncalves/laravel-go-whatsapp) | — | — | — |
 
 ---
 
