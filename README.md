@@ -321,7 +321,7 @@
 |:--|:--:|:--:|:--:|
 | [**Laravel Go Keyable**](https://github.com/jeffersongoncalves/laravel-go-keyable) | `v0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Go One Time Operations**](https://github.com/jeffersongoncalves/laravel-go-one-time-operations) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Passkeys**](https://github.com/jeffersongoncalves/laravel-go-passkeys) | — | — | — |
+| [**Laravel Go Passkeys**](https://github.com/jeffersongoncalves/laravel-go-passkeys) | `v0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Go Review Rateable**](https://github.com/jeffersongoncalves/laravel-go-review-rateable) | `v0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Go Whatsapp**](https://github.com/jeffersongoncalves/laravel-go-whatsapp) | `v0.1.0` | ✅ passing | ⭐ 0 |
 
