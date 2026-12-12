@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**205** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**206** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -18,7 +18,7 @@
 - [🇺🇸 Privacy — US state laws](#-privacy--us-state-laws) (7)
 - [⚜️ Privacy — Quebec Law 25](#-privacy--quebec-law-25) (10)
 - [🇧🇷 Brazil](#-brazil) (5)
-- [🔐 Auth, SSO & Security](#-auth-sso--security) (21)
+- [🔐 Auth, SSO & Security](#-auth-sso--security) (22)
 - [💳 Payments, Commerce & Affiliates](#-payments-commerce--affiliates) (8)
 - [💬 Support & Help Desk](#-support--help-desk) (7)
 - [📝 Content & Localization](#-content--localization) (12)
@@ -212,6 +212,7 @@
 | [**Laravel Go Scanner Guard Traefik**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-traefik) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Security Headers**](https://github.com/jeffersongoncalves/laravel-go-security-headers) | `v0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Session Management**](https://github.com/jeffersongoncalves/laravel-go-session-management) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Socialite**](https://github.com/jeffersongoncalves/laravel-go-socialite) | — | — | — |
 | [**Laravel Go SSO Client**](https://github.com/jeffersongoncalves/laravel-go-sso-client) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go SSO Server**](https://github.com/jeffersongoncalves/laravel-go-sso-server) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Ssrf Guard**](https://github.com/jeffersongoncalves/laravel-go-ssrf-guard) | `v0.1.0` | ✅ passing | ⭐ 1 |
