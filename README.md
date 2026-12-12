@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**203** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**204** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -22,7 +22,7 @@
 - [💳 Payments, Commerce & Affiliates](#-payments-commerce--affiliates) (8)
 - [💬 Support & Help Desk](#-support--help-desk) (7)
 - [📝 Content & Localization](#-content--localization) (12)
-- [🔗 Integrations & Automation](#-integrations--automation) (14)
+- [🔗 Integrations & Automation](#-integrations--automation) (15)
 - [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (9)
 - [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (12)
 - [📦 Other](#-other) (3)
@@ -277,6 +277,7 @@
 | [**Laravel Go SavvyCal**](https://github.com/jeffersongoncalves/laravel-go-savvycal) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Typeform**](https://github.com/jeffersongoncalves/laravel-go-typeform) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Webflow**](https://github.com/jeffersongoncalves/laravel-go-webflow) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Webhooks**](https://github.com/jeffersongoncalves/laravel-go-webhooks) | — | — | — |
 | [**Laravel Go Wistia**](https://github.com/jeffersongoncalves/laravel-go-wistia) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go WordPress**](https://github.com/jeffersongoncalves/laravel-go-wordpress) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Zapier**](https://github.com/jeffersongoncalves/laravel-go-zapier) | `v0.1.0` | ✅ passing | ⭐ 1 |
