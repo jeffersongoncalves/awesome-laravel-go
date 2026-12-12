@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**198** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**199** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -24,7 +24,7 @@
 - [📝 Content & Localization](#-content--localization) (11)
 - [🔗 Integrations & Automation](#-integrations--automation) (14)
 - [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (9)
-- [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (11)
+- [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (12)
 
 ## 📊 Analytics & Tracking
 
@@ -298,6 +298,7 @@
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
 | [**Laravel Go Ban**](https://github.com/jeffersongoncalves/laravel-go-ban) | — | — | — |
+| [**Laravel Go Carve**](https://github.com/jeffersongoncalves/laravel-go-carve) | — | — | — |
 | [**Laravel Go Created By**](https://github.com/jeffersongoncalves/laravel-go-created-by) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Fake Cartoons**](https://github.com/jeffersongoncalves/laravel-go-fake-cartoons) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Favicon**](https://github.com/jeffersongoncalves/laravel-go-favicon) | `v0.1.0` | ✅ passing | ⭐ 1 |
