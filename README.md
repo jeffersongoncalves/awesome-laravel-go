@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**206** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**207** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -18,7 +18,7 @@
 - [🇺🇸 Privacy — US state laws](#-privacy--us-state-laws) (7)
 - [⚜️ Privacy — Quebec Law 25](#-privacy--quebec-law-25) (10)
 - [🇧🇷 Brazil](#-brazil) (5)
-- [🔐 Auth, SSO & Security](#-auth-sso--security) (22)
+- [🔐 Auth, SSO & Security](#-auth-sso--security) (23)
 - [💳 Payments, Commerce & Affiliates](#-payments-commerce--affiliates) (8)
 - [💬 Support & Help Desk](#-support--help-desk) (7)
 - [📝 Content & Localization](#-content--localization) (12)
@@ -201,6 +201,7 @@
 | [**Laravel Go Admin**](https://github.com/jeffersongoncalves/laravel-go-admin) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Html Sanitizer**](https://github.com/jeffersongoncalves/laravel-go-html-sanitizer) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go IP Reputation**](https://github.com/jeffersongoncalves/laravel-go-ip-reputation) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go OIDC**](https://github.com/jeffersongoncalves/laravel-go-oidc) | — | — | — |
 | [**Laravel Go SAML2**](https://github.com/jeffersongoncalves/laravel-go-saml2) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Scanner Guard**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard) | `v0.3.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Scanner Guard Apache**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-apache) | `v0.1.0` | ✅ passing | ⭐ 1 |
