@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category.
 
-**202** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**203** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -21,7 +21,7 @@
 - [🔐 Auth, SSO & Security](#-auth-sso--security) (21)
 - [💳 Payments, Commerce & Affiliates](#-payments-commerce--affiliates) (8)
 - [💬 Support & Help Desk](#-support--help-desk) (7)
-- [📝 Content & Localization](#-content--localization) (11)
+- [📝 Content & Localization](#-content--localization) (12)
 - [🔗 Integrations & Automation](#-integrations--automation) (14)
 - [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (9)
 - [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (12)
@@ -257,6 +257,7 @@
 | [**Laravel Go Locale Cookie**](https://github.com/jeffersongoncalves/laravel-go-locale-cookie) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Markdown**](https://github.com/jeffersongoncalves/laravel-go-markdown) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Markdown for Agents**](https://github.com/jeffersongoncalves/laravel-go-markdown-for-agents) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Open Hours**](https://github.com/jeffersongoncalves/laravel-go-open-hours) | — | — | — |
 | [**Laravel Go Testimonial**](https://github.com/jeffersongoncalves/laravel-go-testimonial) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Topic Normalizer**](https://github.com/jeffersongoncalves/laravel-go-topic-normalizer) | `v0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Go Translation Manager**](https://github.com/jeffersongoncalves/laravel-go-translation-manager) | `v0.1.0` | ✅ passing | ⭐ 1 |
