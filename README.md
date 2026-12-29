@@ -31,300 +31,300 @@
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go Adobe Analytics**](https://github.com/jeffersongoncalves/laravel-go-adobe-analytics) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Amplitude**](https://github.com/jeffersongoncalves/laravel-go-amplitude) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Clarity**](https://github.com/jeffersongoncalves/laravel-go-clarity) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Cloudflare Web Analytics**](https://github.com/jeffersongoncalves/laravel-go-cloudflare-web-analytics) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Fathom**](https://github.com/jeffersongoncalves/laravel-go-fathom) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go GA4**](https://github.com/jeffersongoncalves/laravel-go-ga4) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go GoatCounter**](https://github.com/jeffersongoncalves/laravel-go-goatcounter) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Gtag**](https://github.com/jeffersongoncalves/laravel-go-gtag) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Gtm**](https://github.com/jeffersongoncalves/laravel-go-gtm) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Hotjar**](https://github.com/jeffersongoncalves/laravel-go-hotjar) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Matomo**](https://github.com/jeffersongoncalves/laravel-go-matomo) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Metrics Fathom**](https://github.com/jeffersongoncalves/laravel-go-metrics-fathom) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Metrics GA4**](https://github.com/jeffersongoncalves/laravel-go-metrics-ga4) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Metrics Matomo**](https://github.com/jeffersongoncalves/laravel-go-metrics-matomo) | `v0.1.0` | ✅ passing | ⭐ 2 |
-| [**Laravel Go Metrics Plausible**](https://github.com/jeffersongoncalves/laravel-go-metrics-plausible) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Metrics PostHog**](https://github.com/jeffersongoncalves/laravel-go-metrics-posthog) | `v0.1.0` | ✅ passing | ⭐ 2 |
-| [**Laravel Go Mixpanel**](https://github.com/jeffersongoncalves/laravel-go-mixpanel) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Mixpanel API**](https://github.com/jeffersongoncalves/laravel-go-mixpanel-api) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Optimizely**](https://github.com/jeffersongoncalves/laravel-go-optimizely) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Page Visits**](https://github.com/jeffersongoncalves/laravel-go-page-visits) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Pirsch**](https://github.com/jeffersongoncalves/laravel-go-pirsch) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Pixel**](https://github.com/jeffersongoncalves/laravel-go-pixel) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Plausible**](https://github.com/jeffersongoncalves/laravel-go-plausible) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go PostHog**](https://github.com/jeffersongoncalves/laravel-go-posthog) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Segment**](https://github.com/jeffersongoncalves/laravel-go-segment) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Simple Analytics**](https://github.com/jeffersongoncalves/laravel-go-simple-analytics) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Umami**](https://github.com/jeffersongoncalves/laravel-go-umami) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Adobe Analytics**](https://github.com/jeffersongoncalves/laravel-go-adobe-analytics) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Amplitude**](https://github.com/jeffersongoncalves/laravel-go-amplitude) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Clarity**](https://github.com/jeffersongoncalves/laravel-go-clarity) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Cloudflare Web Analytics**](https://github.com/jeffersongoncalves/laravel-go-cloudflare-web-analytics) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Fathom**](https://github.com/jeffersongoncalves/laravel-go-fathom) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go GA4**](https://github.com/jeffersongoncalves/laravel-go-ga4) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go GoatCounter**](https://github.com/jeffersongoncalves/laravel-go-goatcounter) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Gtag**](https://github.com/jeffersongoncalves/laravel-go-gtag) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Gtm**](https://github.com/jeffersongoncalves/laravel-go-gtm) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Hotjar**](https://github.com/jeffersongoncalves/laravel-go-hotjar) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Matomo**](https://github.com/jeffersongoncalves/laravel-go-matomo) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Metrics Fathom**](https://github.com/jeffersongoncalves/laravel-go-metrics-fathom) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Metrics GA4**](https://github.com/jeffersongoncalves/laravel-go-metrics-ga4) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Metrics Matomo**](https://github.com/jeffersongoncalves/laravel-go-metrics-matomo) | `v0.1.0` | — | ⭐ 2 |
+| [**Laravel Go Metrics Plausible**](https://github.com/jeffersongoncalves/laravel-go-metrics-plausible) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Metrics PostHog**](https://github.com/jeffersongoncalves/laravel-go-metrics-posthog) | `v0.1.0` | — | ⭐ 2 |
+| [**Laravel Go Mixpanel**](https://github.com/jeffersongoncalves/laravel-go-mixpanel) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Mixpanel API**](https://github.com/jeffersongoncalves/laravel-go-mixpanel-api) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Optimizely**](https://github.com/jeffersongoncalves/laravel-go-optimizely) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Page Visits**](https://github.com/jeffersongoncalves/laravel-go-page-visits) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Pirsch**](https://github.com/jeffersongoncalves/laravel-go-pirsch) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Pixel**](https://github.com/jeffersongoncalves/laravel-go-pixel) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Plausible**](https://github.com/jeffersongoncalves/laravel-go-plausible) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go PostHog**](https://github.com/jeffersongoncalves/laravel-go-posthog) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Segment**](https://github.com/jeffersongoncalves/laravel-go-segment) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Simple Analytics**](https://github.com/jeffersongoncalves/laravel-go-simple-analytics) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Umami**](https://github.com/jeffersongoncalves/laravel-go-umami) | `v0.1.0` | — | ⭐ 1 |
 
 ## 📣 Marketing, CRM & Email
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go ActiveCampaign**](https://github.com/jeffersongoncalves/laravel-go-activecampaign) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Apollo**](https://github.com/jeffersongoncalves/laravel-go-apollo) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Beehiiv**](https://github.com/jeffersongoncalves/laravel-go-beehiiv) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Brevo**](https://github.com/jeffersongoncalves/laravel-go-brevo) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Buffer**](https://github.com/jeffersongoncalves/laravel-go-buffer) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Clearbit**](https://github.com/jeffersongoncalves/laravel-go-clearbit) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go ConvertKit**](https://github.com/jeffersongoncalves/laravel-go-convertkit) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Customer.io**](https://github.com/jeffersongoncalves/laravel-go-customer-io) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Dub**](https://github.com/jeffersongoncalves/laravel-go-dub) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go HubSpot**](https://github.com/jeffersongoncalves/laravel-go-hubspot) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Hunter**](https://github.com/jeffersongoncalves/laravel-go-hunter) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Instantly**](https://github.com/jeffersongoncalves/laravel-go-instantly) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Klaviyo**](https://github.com/jeffersongoncalves/laravel-go-klaviyo) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Lemlist**](https://github.com/jeffersongoncalves/laravel-go-lemlist) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Mail**](https://github.com/jeffersongoncalves/laravel-go-mail) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Mail Editor**](https://github.com/jeffersongoncalves/laravel-go-mail-editor) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Mailchimp**](https://github.com/jeffersongoncalves/laravel-go-mailchimp) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Newsletter**](https://github.com/jeffersongoncalves/laravel-go-newsletter) | `v0.1.0` | ✅ passing | ⭐ 2 |
-| [**Laravel Go OneSignal**](https://github.com/jeffersongoncalves/laravel-go-onesignal) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Postmark**](https://github.com/jeffersongoncalves/laravel-go-postmark) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Resend**](https://github.com/jeffersongoncalves/laravel-go-resend) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Salesforce**](https://github.com/jeffersongoncalves/laravel-go-salesforce) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go SendGrid**](https://github.com/jeffersongoncalves/laravel-go-sendgrid) | `v0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Snov**](https://github.com/jeffersongoncalves/laravel-go-snov) | `v0.2.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go ActiveCampaign**](https://github.com/jeffersongoncalves/laravel-go-activecampaign) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Apollo**](https://github.com/jeffersongoncalves/laravel-go-apollo) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Beehiiv**](https://github.com/jeffersongoncalves/laravel-go-beehiiv) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Brevo**](https://github.com/jeffersongoncalves/laravel-go-brevo) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Buffer**](https://github.com/jeffersongoncalves/laravel-go-buffer) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Clearbit**](https://github.com/jeffersongoncalves/laravel-go-clearbit) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go ConvertKit**](https://github.com/jeffersongoncalves/laravel-go-convertkit) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Customer.io**](https://github.com/jeffersongoncalves/laravel-go-customer-io) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Dub**](https://github.com/jeffersongoncalves/laravel-go-dub) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go HubSpot**](https://github.com/jeffersongoncalves/laravel-go-hubspot) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Hunter**](https://github.com/jeffersongoncalves/laravel-go-hunter) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Instantly**](https://github.com/jeffersongoncalves/laravel-go-instantly) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Klaviyo**](https://github.com/jeffersongoncalves/laravel-go-klaviyo) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Lemlist**](https://github.com/jeffersongoncalves/laravel-go-lemlist) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Mail**](https://github.com/jeffersongoncalves/laravel-go-mail) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Mail Editor**](https://github.com/jeffersongoncalves/laravel-go-mail-editor) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Mailchimp**](https://github.com/jeffersongoncalves/laravel-go-mailchimp) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Newsletter**](https://github.com/jeffersongoncalves/laravel-go-newsletter) | `v0.1.0` | — | ⭐ 2 |
+| [**Laravel Go OneSignal**](https://github.com/jeffersongoncalves/laravel-go-onesignal) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Postmark**](https://github.com/jeffersongoncalves/laravel-go-postmark) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Resend**](https://github.com/jeffersongoncalves/laravel-go-resend) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Salesforce**](https://github.com/jeffersongoncalves/laravel-go-salesforce) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go SendGrid**](https://github.com/jeffersongoncalves/laravel-go-sendgrid) | `v0.2.0` | — | ⭐ 1 |
+| [**Laravel Go Snov**](https://github.com/jeffersongoncalves/laravel-go-snov) | `v0.2.0` | — | ⭐ 1 |
 
 ## 🎯 Ads, SEO & Reviews
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go Ahrefs**](https://github.com/jeffersongoncalves/laravel-go-ahrefs) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go DataForSEO**](https://github.com/jeffersongoncalves/laravel-go-dataforseo) | `v0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go G2**](https://github.com/jeffersongoncalves/laravel-go-g2) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Google Ads**](https://github.com/jeffersongoncalves/laravel-go-google-ads) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Google Search Console**](https://github.com/jeffersongoncalves/laravel-go-google-search-console) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Keywords Everywhere**](https://github.com/jeffersongoncalves/laravel-go-keywords-everywhere) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go LinkedIn Ads**](https://github.com/jeffersongoncalves/laravel-go-linkedin-ads) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Meta Ads**](https://github.com/jeffersongoncalves/laravel-go-meta-ads) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Semrush**](https://github.com/jeffersongoncalves/laravel-go-semrush) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go TikTok Ads**](https://github.com/jeffersongoncalves/laravel-go-tiktok-ads) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Trustpilot**](https://github.com/jeffersongoncalves/laravel-go-trustpilot) | `v0.2.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Ahrefs**](https://github.com/jeffersongoncalves/laravel-go-ahrefs) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go DataForSEO**](https://github.com/jeffersongoncalves/laravel-go-dataforseo) | `v0.2.0` | — | ⭐ 1 |
+| [**Laravel Go G2**](https://github.com/jeffersongoncalves/laravel-go-g2) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Google Ads**](https://github.com/jeffersongoncalves/laravel-go-google-ads) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Google Search Console**](https://github.com/jeffersongoncalves/laravel-go-google-search-console) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Keywords Everywhere**](https://github.com/jeffersongoncalves/laravel-go-keywords-everywhere) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go LinkedIn Ads**](https://github.com/jeffersongoncalves/laravel-go-linkedin-ads) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Meta Ads**](https://github.com/jeffersongoncalves/laravel-go-meta-ads) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Semrush**](https://github.com/jeffersongoncalves/laravel-go-semrush) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go TikTok Ads**](https://github.com/jeffersongoncalves/laravel-go-tiktok-ads) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Trustpilot**](https://github.com/jeffersongoncalves/laravel-go-trustpilot) | `v0.2.0` | — | ⭐ 1 |
 
 ## 🛡️ Privacy & Consent
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go Cookie Consent**](https://github.com/jeffersongoncalves/laravel-go-cookie-consent) | `v0.1.0` | ✅ passing | ⭐ 2 |
-| [**Laravel Go Privacy**](https://github.com/jeffersongoncalves/laravel-go-privacy) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Cookie Consent**](https://github.com/jeffersongoncalves/laravel-go-cookie-consent) | `v0.1.0` | — | ⭐ 2 |
+| [**Laravel Go Privacy**](https://github.com/jeffersongoncalves/laravel-go-privacy) | `v0.1.0` | — | ⭐ 1 |
 
 ## 🇧🇷 Privacy — LGPD (Brazil)
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go LGPD**](https://github.com/jeffersongoncalves/laravel-go-lgpd) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go LGPD Audit Log**](https://github.com/jeffersongoncalves/laravel-go-lgpd-audit-log) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go LGPD Consent**](https://github.com/jeffersongoncalves/laravel-go-lgpd-consent) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go LGPD DSAR**](https://github.com/jeffersongoncalves/laravel-go-lgpd-dsar) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go LGPD Incidents**](https://github.com/jeffersongoncalves/laravel-go-lgpd-incidents) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go LGPD Minors**](https://github.com/jeffersongoncalves/laravel-go-lgpd-minors) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go LGPD Records**](https://github.com/jeffersongoncalves/laravel-go-lgpd-records) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go LGPD Retention**](https://github.com/jeffersongoncalves/laravel-go-lgpd-retention) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go LGPD RIPD**](https://github.com/jeffersongoncalves/laravel-go-lgpd-ripd) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go LGPD Takedown**](https://github.com/jeffersongoncalves/laravel-go-lgpd-takedown) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go LGPD Vendors**](https://github.com/jeffersongoncalves/laravel-go-lgpd-vendors) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go LGPD**](https://github.com/jeffersongoncalves/laravel-go-lgpd) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go LGPD Audit Log**](https://github.com/jeffersongoncalves/laravel-go-lgpd-audit-log) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go LGPD Consent**](https://github.com/jeffersongoncalves/laravel-go-lgpd-consent) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go LGPD DSAR**](https://github.com/jeffersongoncalves/laravel-go-lgpd-dsar) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go LGPD Incidents**](https://github.com/jeffersongoncalves/laravel-go-lgpd-incidents) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go LGPD Minors**](https://github.com/jeffersongoncalves/laravel-go-lgpd-minors) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go LGPD Records**](https://github.com/jeffersongoncalves/laravel-go-lgpd-records) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go LGPD Retention**](https://github.com/jeffersongoncalves/laravel-go-lgpd-retention) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go LGPD RIPD**](https://github.com/jeffersongoncalves/laravel-go-lgpd-ripd) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go LGPD Takedown**](https://github.com/jeffersongoncalves/laravel-go-lgpd-takedown) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go LGPD Vendors**](https://github.com/jeffersongoncalves/laravel-go-lgpd-vendors) | `v0.1.0` | — | ⭐ 1 |
 
 ## 🇪🇺 Privacy — GDPR (EU)
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go GDPR**](https://github.com/jeffersongoncalves/laravel-go-gdpr) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go GDPR Audit Log**](https://github.com/jeffersongoncalves/laravel-go-gdpr-audit-log) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go GDPR Breaches**](https://github.com/jeffersongoncalves/laravel-go-gdpr-breaches) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go GDPR Children**](https://github.com/jeffersongoncalves/laravel-go-gdpr-children) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go GDPR Consent**](https://github.com/jeffersongoncalves/laravel-go-gdpr-consent) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go GDPR DPIA**](https://github.com/jeffersongoncalves/laravel-go-gdpr-dpia) | `v0.1.1` | ✅ passing | ⭐ 1 |
-| [**Laravel Go GDPR DSAR**](https://github.com/jeffersongoncalves/laravel-go-gdpr-dsar) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go GDPR Records**](https://github.com/jeffersongoncalves/laravel-go-gdpr-records) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go GDPR Retention**](https://github.com/jeffersongoncalves/laravel-go-gdpr-retention) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go GDPR Vendors**](https://github.com/jeffersongoncalves/laravel-go-gdpr-vendors) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go GDPR**](https://github.com/jeffersongoncalves/laravel-go-gdpr) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go GDPR Audit Log**](https://github.com/jeffersongoncalves/laravel-go-gdpr-audit-log) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go GDPR Breaches**](https://github.com/jeffersongoncalves/laravel-go-gdpr-breaches) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go GDPR Children**](https://github.com/jeffersongoncalves/laravel-go-gdpr-children) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go GDPR Consent**](https://github.com/jeffersongoncalves/laravel-go-gdpr-consent) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go GDPR DPIA**](https://github.com/jeffersongoncalves/laravel-go-gdpr-dpia) | `v0.1.1` | — | ⭐ 1 |
+| [**Laravel Go GDPR DSAR**](https://github.com/jeffersongoncalves/laravel-go-gdpr-dsar) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go GDPR Records**](https://github.com/jeffersongoncalves/laravel-go-gdpr-records) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go GDPR Retention**](https://github.com/jeffersongoncalves/laravel-go-gdpr-retention) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go GDPR Vendors**](https://github.com/jeffersongoncalves/laravel-go-gdpr-vendors) | `v0.1.0` | — | ⭐ 1 |
 
 ## 🇺🇸 Privacy — CCPA (California)
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go CCPA**](https://github.com/jeffersongoncalves/laravel-go-ccpa) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go CCPA Audit Log**](https://github.com/jeffersongoncalves/laravel-go-ccpa-audit-log) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go CCPA Breaches**](https://github.com/jeffersongoncalves/laravel-go-ccpa-breaches) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go CCPA Minors**](https://github.com/jeffersongoncalves/laravel-go-ccpa-minors) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go CCPA Notices**](https://github.com/jeffersongoncalves/laravel-go-ccpa-notices) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go CCPA Opt-Out**](https://github.com/jeffersongoncalves/laravel-go-ccpa-opt-out) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go CCPA Requests**](https://github.com/jeffersongoncalves/laravel-go-ccpa-requests) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go CCPA Retention**](https://github.com/jeffersongoncalves/laravel-go-ccpa-retention) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go CCPA Risk Assessments**](https://github.com/jeffersongoncalves/laravel-go-ccpa-risk-assessments) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go CCPA Vendors**](https://github.com/jeffersongoncalves/laravel-go-ccpa-vendors) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go CCPA**](https://github.com/jeffersongoncalves/laravel-go-ccpa) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go CCPA Audit Log**](https://github.com/jeffersongoncalves/laravel-go-ccpa-audit-log) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go CCPA Breaches**](https://github.com/jeffersongoncalves/laravel-go-ccpa-breaches) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go CCPA Minors**](https://github.com/jeffersongoncalves/laravel-go-ccpa-minors) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go CCPA Notices**](https://github.com/jeffersongoncalves/laravel-go-ccpa-notices) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go CCPA Opt-Out**](https://github.com/jeffersongoncalves/laravel-go-ccpa-opt-out) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go CCPA Requests**](https://github.com/jeffersongoncalves/laravel-go-ccpa-requests) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go CCPA Retention**](https://github.com/jeffersongoncalves/laravel-go-ccpa-retention) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go CCPA Risk Assessments**](https://github.com/jeffersongoncalves/laravel-go-ccpa-risk-assessments) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go CCPA Vendors**](https://github.com/jeffersongoncalves/laravel-go-ccpa-vendors) | `v0.1.0` | — | ⭐ 1 |
 
 ## 🇺🇸 Privacy — US state laws
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go US Privacy**](https://github.com/jeffersongoncalves/laravel-go-us-privacy) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go US Privacy Assessments**](https://github.com/jeffersongoncalves/laravel-go-us-privacy-assessments) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go US Privacy Minors**](https://github.com/jeffersongoncalves/laravel-go-us-privacy-minors) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go US Privacy Notices**](https://github.com/jeffersongoncalves/laravel-go-us-privacy-notices) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go US Privacy Opt-Out**](https://github.com/jeffersongoncalves/laravel-go-us-privacy-opt-out) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go US Privacy Requests**](https://github.com/jeffersongoncalves/laravel-go-us-privacy-requests) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go US Privacy Vendors**](https://github.com/jeffersongoncalves/laravel-go-us-privacy-vendors) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go US Privacy**](https://github.com/jeffersongoncalves/laravel-go-us-privacy) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go US Privacy Assessments**](https://github.com/jeffersongoncalves/laravel-go-us-privacy-assessments) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go US Privacy Minors**](https://github.com/jeffersongoncalves/laravel-go-us-privacy-minors) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go US Privacy Notices**](https://github.com/jeffersongoncalves/laravel-go-us-privacy-notices) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go US Privacy Opt-Out**](https://github.com/jeffersongoncalves/laravel-go-us-privacy-opt-out) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go US Privacy Requests**](https://github.com/jeffersongoncalves/laravel-go-us-privacy-requests) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go US Privacy Vendors**](https://github.com/jeffersongoncalves/laravel-go-us-privacy-vendors) | `v0.1.0` | — | ⭐ 1 |
 
 ## ⚜️ Privacy — Quebec Law 25
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go Quebec**](https://github.com/jeffersongoncalves/laravel-go-quebec) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Quebec Audit Log**](https://github.com/jeffersongoncalves/laravel-go-quebec-audit-log) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Quebec Consent**](https://github.com/jeffersongoncalves/laravel-go-quebec-consent) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Quebec Governance**](https://github.com/jeffersongoncalves/laravel-go-quebec-governance) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Quebec Incidents**](https://github.com/jeffersongoncalves/laravel-go-quebec-incidents) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Quebec Minors**](https://github.com/jeffersongoncalves/laravel-go-quebec-minors) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Quebec PIA**](https://github.com/jeffersongoncalves/laravel-go-quebec-pia) | `v0.1.1` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Quebec Requests**](https://github.com/jeffersongoncalves/laravel-go-quebec-requests) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Quebec Retention**](https://github.com/jeffersongoncalves/laravel-go-quebec-retention) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Quebec Vendors**](https://github.com/jeffersongoncalves/laravel-go-quebec-vendors) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Quebec**](https://github.com/jeffersongoncalves/laravel-go-quebec) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Quebec Audit Log**](https://github.com/jeffersongoncalves/laravel-go-quebec-audit-log) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Quebec Consent**](https://github.com/jeffersongoncalves/laravel-go-quebec-consent) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Quebec Governance**](https://github.com/jeffersongoncalves/laravel-go-quebec-governance) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Quebec Incidents**](https://github.com/jeffersongoncalves/laravel-go-quebec-incidents) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Quebec Minors**](https://github.com/jeffersongoncalves/laravel-go-quebec-minors) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Quebec PIA**](https://github.com/jeffersongoncalves/laravel-go-quebec-pia) | `v0.1.1` | — | ⭐ 1 |
+| [**Laravel Go Quebec Requests**](https://github.com/jeffersongoncalves/laravel-go-quebec-requests) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Quebec Retention**](https://github.com/jeffersongoncalves/laravel-go-quebec-retention) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Quebec Vendors**](https://github.com/jeffersongoncalves/laravel-go-quebec-vendors) | `v0.1.0` | — | ⭐ 1 |
 
 ## 🇧🇷 Brazil
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go Autentique**](https://github.com/jeffersongoncalves/laravel-go-autentique) | `v0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Brazil Holidays**](https://github.com/jeffersongoncalves/laravel-go-brazil-holidays) | `v0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go CEP**](https://github.com/jeffersongoncalves/laravel-go-cep) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go CNPJ**](https://github.com/jeffersongoncalves/laravel-go-cnpj) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go ZapSign**](https://github.com/jeffersongoncalves/laravel-go-zapsign) | `v0.2.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Autentique**](https://github.com/jeffersongoncalves/laravel-go-autentique) | `v0.2.0` | — | ⭐ 1 |
+| [**Laravel Go Brazil Holidays**](https://github.com/jeffersongoncalves/laravel-go-brazil-holidays) | `v0.2.0` | — | ⭐ 1 |
+| [**Laravel Go CEP**](https://github.com/jeffersongoncalves/laravel-go-cep) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go CNPJ**](https://github.com/jeffersongoncalves/laravel-go-cnpj) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go ZapSign**](https://github.com/jeffersongoncalves/laravel-go-zapsign) | `v0.2.0` | — | ⭐ 1 |
 
 ## 🔐 Auth, SSO & Security
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go Admin**](https://github.com/jeffersongoncalves/laravel-go-admin) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Html Sanitizer**](https://github.com/jeffersongoncalves/laravel-go-html-sanitizer) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go IP Reputation**](https://github.com/jeffersongoncalves/laravel-go-ip-reputation) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go OIDC**](https://github.com/jeffersongoncalves/laravel-go-oidc) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go SAML2**](https://github.com/jeffersongoncalves/laravel-go-saml2) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Scanner Guard**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard) | `v0.3.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Scanner Guard Apache**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-apache) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Scanner Guard AWS WAF**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-aws-waf) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Scanner Guard Caddy**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-caddy) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Scanner Guard Cloudflare**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-cloudflare) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Scanner Guard HAProxy**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-haproxy) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Scanner Guard nginx**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-nginx) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Scanner Guard Traefik**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-traefik) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Security Headers**](https://github.com/jeffersongoncalves/laravel-go-security-headers) | `v0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Session Management**](https://github.com/jeffersongoncalves/laravel-go-session-management) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Socialite**](https://github.com/jeffersongoncalves/laravel-go-socialite) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go SSO Client**](https://github.com/jeffersongoncalves/laravel-go-sso-client) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go SSO Server**](https://github.com/jeffersongoncalves/laravel-go-sso-server) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Ssrf Guard**](https://github.com/jeffersongoncalves/laravel-go-ssrf-guard) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Teams**](https://github.com/jeffersongoncalves/laravel-go-teams) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go User**](https://github.com/jeffersongoncalves/laravel-go-user) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Visitor Fingerprint**](https://github.com/jeffersongoncalves/laravel-go-visitor-fingerprint) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Webhook Signatures**](https://github.com/jeffersongoncalves/laravel-go-webhook-signatures) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Admin**](https://github.com/jeffersongoncalves/laravel-go-admin) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Html Sanitizer**](https://github.com/jeffersongoncalves/laravel-go-html-sanitizer) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go IP Reputation**](https://github.com/jeffersongoncalves/laravel-go-ip-reputation) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go OIDC**](https://github.com/jeffersongoncalves/laravel-go-oidc) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go SAML2**](https://github.com/jeffersongoncalves/laravel-go-saml2) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Scanner Guard**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard) | `v0.3.0` | — | ⭐ 1 |
+| [**Laravel Go Scanner Guard Apache**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-apache) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Scanner Guard AWS WAF**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-aws-waf) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Scanner Guard Caddy**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-caddy) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Scanner Guard Cloudflare**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-cloudflare) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Scanner Guard HAProxy**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-haproxy) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Scanner Guard nginx**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-nginx) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Scanner Guard Traefik**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-traefik) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Security Headers**](https://github.com/jeffersongoncalves/laravel-go-security-headers) | `v0.2.0` | — | ⭐ 1 |
+| [**Laravel Go Session Management**](https://github.com/jeffersongoncalves/laravel-go-session-management) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Socialite**](https://github.com/jeffersongoncalves/laravel-go-socialite) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go SSO Client**](https://github.com/jeffersongoncalves/laravel-go-sso-client) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go SSO Server**](https://github.com/jeffersongoncalves/laravel-go-sso-server) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Ssrf Guard**](https://github.com/jeffersongoncalves/laravel-go-ssrf-guard) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Teams**](https://github.com/jeffersongoncalves/laravel-go-teams) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go User**](https://github.com/jeffersongoncalves/laravel-go-user) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Visitor Fingerprint**](https://github.com/jeffersongoncalves/laravel-go-visitor-fingerprint) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Webhook Signatures**](https://github.com/jeffersongoncalves/laravel-go-webhook-signatures) | `v0.1.0` | — | ⭐ 1 |
 
 ## 💳 Payments, Commerce & Affiliates
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go Mention Me**](https://github.com/jeffersongoncalves/laravel-go-mention-me) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Paddle**](https://github.com/jeffersongoncalves/laravel-go-paddle) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go PartnerStack**](https://github.com/jeffersongoncalves/laravel-go-partnerstack) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Rewardful**](https://github.com/jeffersongoncalves/laravel-go-rewardful) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Shopify**](https://github.com/jeffersongoncalves/laravel-go-shopify) | `v0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Stripe**](https://github.com/jeffersongoncalves/laravel-go-stripe) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Tolt**](https://github.com/jeffersongoncalves/laravel-go-tolt) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go WooCommerce**](https://github.com/jeffersongoncalves/laravel-go-woocommerce) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Mention Me**](https://github.com/jeffersongoncalves/laravel-go-mention-me) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Paddle**](https://github.com/jeffersongoncalves/laravel-go-paddle) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go PartnerStack**](https://github.com/jeffersongoncalves/laravel-go-partnerstack) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Rewardful**](https://github.com/jeffersongoncalves/laravel-go-rewardful) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Shopify**](https://github.com/jeffersongoncalves/laravel-go-shopify) | `v0.2.0` | — | ⭐ 1 |
+| [**Laravel Go Stripe**](https://github.com/jeffersongoncalves/laravel-go-stripe) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Tolt**](https://github.com/jeffersongoncalves/laravel-go-tolt) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go WooCommerce**](https://github.com/jeffersongoncalves/laravel-go-woocommerce) | `v0.1.0` | — | ⭐ 1 |
 
 ## 💬 Support & Help Desk
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go Crisp**](https://github.com/jeffersongoncalves/laravel-go-crisp) | `v0.1.0` | ✅ passing | ⭐ 2 |
-| [**Laravel Go Help Desk**](https://github.com/jeffersongoncalves/laravel-go-help-desk) | `v0.3.0` | ✅ passing | ⭐ 2 |
-| [**Laravel Go Intercom**](https://github.com/jeffersongoncalves/laravel-go-intercom) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Knowledge Base**](https://github.com/jeffersongoncalves/laravel-go-knowledge-base) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Service Desk**](https://github.com/jeffersongoncalves/laravel-go-service-desk) | `v0.2.0` | ✅ passing | ⭐ 2 |
-| [**Laravel Go Tawk.to**](https://github.com/jeffersongoncalves/laravel-go-tawk-to) | `v0.1.0` | ✅ passing | ⭐ 2 |
-| [**Laravel Go WhatsApp Widget**](https://github.com/jeffersongoncalves/laravel-go-whatsapp-widget) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Crisp**](https://github.com/jeffersongoncalves/laravel-go-crisp) | `v0.1.0` | — | ⭐ 2 |
+| [**Laravel Go Help Desk**](https://github.com/jeffersongoncalves/laravel-go-help-desk) | `v0.3.0` | — | ⭐ 2 |
+| [**Laravel Go Intercom**](https://github.com/jeffersongoncalves/laravel-go-intercom) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Knowledge Base**](https://github.com/jeffersongoncalves/laravel-go-knowledge-base) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Service Desk**](https://github.com/jeffersongoncalves/laravel-go-service-desk) | `v0.2.0` | — | ⭐ 2 |
+| [**Laravel Go Tawk.to**](https://github.com/jeffersongoncalves/laravel-go-tawk-to) | `v0.1.0` | — | ⭐ 2 |
+| [**Laravel Go WhatsApp Widget**](https://github.com/jeffersongoncalves/laravel-go-whatsapp-widget) | `v0.1.0` | — | ⭐ 1 |
 
 ## 📝 Content & Localization
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go Auto Translate**](https://github.com/jeffersongoncalves/laravel-go-auto-translate) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Benefit**](https://github.com/jeffersongoncalves/laravel-go-benefit) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go CMS**](https://github.com/jeffersongoncalves/laravel-go-cms) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go FAQ**](https://github.com/jeffersongoncalves/laravel-go-faq) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go How It Works**](https://github.com/jeffersongoncalves/laravel-go-how-it-works) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Locale Cookie**](https://github.com/jeffersongoncalves/laravel-go-locale-cookie) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Markdown**](https://github.com/jeffersongoncalves/laravel-go-markdown) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Markdown for Agents**](https://github.com/jeffersongoncalves/laravel-go-markdown-for-agents) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Open Hours**](https://github.com/jeffersongoncalves/laravel-go-open-hours) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Testimonial**](https://github.com/jeffersongoncalves/laravel-go-testimonial) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Topic Normalizer**](https://github.com/jeffersongoncalves/laravel-go-topic-normalizer) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Translation Manager**](https://github.com/jeffersongoncalves/laravel-go-translation-manager) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Auto Translate**](https://github.com/jeffersongoncalves/laravel-go-auto-translate) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Benefit**](https://github.com/jeffersongoncalves/laravel-go-benefit) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go CMS**](https://github.com/jeffersongoncalves/laravel-go-cms) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go FAQ**](https://github.com/jeffersongoncalves/laravel-go-faq) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go How It Works**](https://github.com/jeffersongoncalves/laravel-go-how-it-works) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Locale Cookie**](https://github.com/jeffersongoncalves/laravel-go-locale-cookie) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Markdown**](https://github.com/jeffersongoncalves/laravel-go-markdown) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Markdown for Agents**](https://github.com/jeffersongoncalves/laravel-go-markdown-for-agents) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Open Hours**](https://github.com/jeffersongoncalves/laravel-go-open-hours) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Testimonial**](https://github.com/jeffersongoncalves/laravel-go-testimonial) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Topic Normalizer**](https://github.com/jeffersongoncalves/laravel-go-topic-normalizer) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Translation Manager**](https://github.com/jeffersongoncalves/laravel-go-translation-manager) | `v0.1.0` | — | ⭐ 1 |
 
 ## 🔗 Integrations & Automation
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go Calendly**](https://github.com/jeffersongoncalves/laravel-go-calendly) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Demio**](https://github.com/jeffersongoncalves/laravel-go-demio) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Github Client**](https://github.com/jeffersongoncalves/laravel-go-github-client) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Github Contributions**](https://github.com/jeffersongoncalves/laravel-go-github-contributions) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Github Readme**](https://github.com/jeffersongoncalves/laravel-go-github-readme) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Github Stats**](https://github.com/jeffersongoncalves/laravel-go-github-stats) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Livestorm**](https://github.com/jeffersongoncalves/laravel-go-livestorm) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go npm Readme**](https://github.com/jeffersongoncalves/laravel-go-npm-readme) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go SavvyCal**](https://github.com/jeffersongoncalves/laravel-go-savvycal) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Typeform**](https://github.com/jeffersongoncalves/laravel-go-typeform) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Webflow**](https://github.com/jeffersongoncalves/laravel-go-webflow) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Webhooks**](https://github.com/jeffersongoncalves/laravel-go-webhooks) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Wistia**](https://github.com/jeffersongoncalves/laravel-go-wistia) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go WordPress**](https://github.com/jeffersongoncalves/laravel-go-wordpress) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Zapier**](https://github.com/jeffersongoncalves/laravel-go-zapier) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Calendly**](https://github.com/jeffersongoncalves/laravel-go-calendly) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Demio**](https://github.com/jeffersongoncalves/laravel-go-demio) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Github Client**](https://github.com/jeffersongoncalves/laravel-go-github-client) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Github Contributions**](https://github.com/jeffersongoncalves/laravel-go-github-contributions) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Github Readme**](https://github.com/jeffersongoncalves/laravel-go-github-readme) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Github Stats**](https://github.com/jeffersongoncalves/laravel-go-github-stats) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Livestorm**](https://github.com/jeffersongoncalves/laravel-go-livestorm) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go npm Readme**](https://github.com/jeffersongoncalves/laravel-go-npm-readme) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go SavvyCal**](https://github.com/jeffersongoncalves/laravel-go-savvycal) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Typeform**](https://github.com/jeffersongoncalves/laravel-go-typeform) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Webflow**](https://github.com/jeffersongoncalves/laravel-go-webflow) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Webhooks**](https://github.com/jeffersongoncalves/laravel-go-webhooks) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Wistia**](https://github.com/jeffersongoncalves/laravel-go-wistia) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go WordPress**](https://github.com/jeffersongoncalves/laravel-go-wordpress) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Zapier**](https://github.com/jeffersongoncalves/laravel-go-zapier) | `v0.1.0` | — | ⭐ 1 |
 
 ## ⚙️ Infrastructure, Queues & Logging
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go Centrifugo**](https://github.com/jeffersongoncalves/laravel-go-centrifugo) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Discord Logger**](https://github.com/jeffersongoncalves/laravel-go-discord-logger) | `v0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Image Cache**](https://github.com/jeffersongoncalves/laravel-go-image-cache) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Page Cache**](https://github.com/jeffersongoncalves/laravel-go-page-cache) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Queue Consumer**](https://github.com/jeffersongoncalves/laravel-go-queue-consumer) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Queue Management**](https://github.com/jeffersongoncalves/laravel-go-queue-management) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Queue Worker**](https://github.com/jeffersongoncalves/laravel-go-queue-worker) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Settings Discord Logger**](https://github.com/jeffersongoncalves/laravel-go-settings-discord-logger) | `v0.1.0` | ✅ passing | ⭐ 2 |
-| [**Laravel Go Telegram Logger**](https://github.com/jeffersongoncalves/laravel-go-telegram-logger) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Centrifugo**](https://github.com/jeffersongoncalves/laravel-go-centrifugo) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Discord Logger**](https://github.com/jeffersongoncalves/laravel-go-discord-logger) | `v0.2.0` | — | ⭐ 1 |
+| [**Laravel Go Image Cache**](https://github.com/jeffersongoncalves/laravel-go-image-cache) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Page Cache**](https://github.com/jeffersongoncalves/laravel-go-page-cache) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Queue Consumer**](https://github.com/jeffersongoncalves/laravel-go-queue-consumer) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Queue Management**](https://github.com/jeffersongoncalves/laravel-go-queue-management) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Queue Worker**](https://github.com/jeffersongoncalves/laravel-go-queue-worker) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Settings Discord Logger**](https://github.com/jeffersongoncalves/laravel-go-settings-discord-logger) | `v0.1.0` | — | ⭐ 2 |
+| [**Laravel Go Telegram Logger**](https://github.com/jeffersongoncalves/laravel-go-telegram-logger) | `v0.1.0` | — | ⭐ 1 |
 
 ## 🧰 Developer Tools & Utilities
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go Ban**](https://github.com/jeffersongoncalves/laravel-go-ban) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Carve**](https://github.com/jeffersongoncalves/laravel-go-carve) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Created By**](https://github.com/jeffersongoncalves/laravel-go-created-by) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Fake Cartoons**](https://github.com/jeffersongoncalves/laravel-go-fake-cartoons) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Favicon**](https://github.com/jeffersongoncalves/laravel-go-favicon) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Favicon Proxy**](https://github.com/jeffersongoncalves/laravel-go-favicon-proxy) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Pwa Favicon**](https://github.com/jeffersongoncalves/laravel-go-pwa-favicon) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Pwa Service Worker**](https://github.com/jeffersongoncalves/laravel-go-pwa-service-worker) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Report Url**](https://github.com/jeffersongoncalves/laravel-go-report-url) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Saved Filter**](https://github.com/jeffersongoncalves/laravel-go-saved-filter) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Settings**](https://github.com/jeffersongoncalves/laravel-go-settings) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Short URL**](https://github.com/jeffersongoncalves/laravel-go-short-url) | `v0.2.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Ban**](https://github.com/jeffersongoncalves/laravel-go-ban) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Carve**](https://github.com/jeffersongoncalves/laravel-go-carve) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Created By**](https://github.com/jeffersongoncalves/laravel-go-created-by) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Fake Cartoons**](https://github.com/jeffersongoncalves/laravel-go-fake-cartoons) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Favicon**](https://github.com/jeffersongoncalves/laravel-go-favicon) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Favicon Proxy**](https://github.com/jeffersongoncalves/laravel-go-favicon-proxy) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Pwa Favicon**](https://github.com/jeffersongoncalves/laravel-go-pwa-favicon) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Pwa Service Worker**](https://github.com/jeffersongoncalves/laravel-go-pwa-service-worker) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Report Url**](https://github.com/jeffersongoncalves/laravel-go-report-url) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Saved Filter**](https://github.com/jeffersongoncalves/laravel-go-saved-filter) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Settings**](https://github.com/jeffersongoncalves/laravel-go-settings) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Short URL**](https://github.com/jeffersongoncalves/laravel-go-short-url) | `v0.2.0` | — | ⭐ 1 |
 
 ## 📦 Other
 
 | Package | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Go Keyable**](https://github.com/jeffersongoncalves/laravel-go-keyable) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go One Time Operations**](https://github.com/jeffersongoncalves/laravel-go-one-time-operations) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Passkeys**](https://github.com/jeffersongoncalves/laravel-go-passkeys) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Review Rateable**](https://github.com/jeffersongoncalves/laravel-go-review-rateable) | `v0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Go Whatsapp**](https://github.com/jeffersongoncalves/laravel-go-whatsapp) | `v0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Go Keyable**](https://github.com/jeffersongoncalves/laravel-go-keyable) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go One Time Operations**](https://github.com/jeffersongoncalves/laravel-go-one-time-operations) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Passkeys**](https://github.com/jeffersongoncalves/laravel-go-passkeys) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Review Rateable**](https://github.com/jeffersongoncalves/laravel-go-review-rateable) | `v0.1.0` | — | ⭐ 1 |
+| [**Laravel Go Whatsapp**](https://github.com/jeffersongoncalves/laravel-go-whatsapp) | `v0.1.0` | — | ⭐ 1 |
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-28. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-29. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
